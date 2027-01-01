@@ -28,7 +28,7 @@ filas, uso e saúde da instância. Não há chat nem execução do agente dentro
 - **Aprovações no canal:** efeitos externos mostram a chamada e os argumentos antes de executar.
 
 Código-fonte e contribuições:
-[Vectora Bot no GitHub](https://github.com/vectora-company/vectora-bot).
+[Vectora Bot no GitHub](https://github.com/vectora-workspace-ai/vectora-bot).
 
 > A logo e o banner desta página são a identidade visual provisória do Vectora Bot.
 

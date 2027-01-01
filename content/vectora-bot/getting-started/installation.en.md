@@ -7,8 +7,8 @@ weight: 2
 Prerequisites: Node.js 24+, Bun 1.4+, Git, Rust/Cargo 1.95+ and `protoc`. Engine is not published to a registry yet, so the Bot consumes it from the sibling checkout `../engine`, at the revision pinned by the repository CI.
 
 ```bash
-git clone https://github.com/vectora-company/engine.git
-git clone https://github.com/vectora-company/vectora-bot.git
+git clone https://github.com/vectora-workspace-ai/engine.git
+git clone https://github.com/vectora-workspace-ai/vectora-bot.git
 npm --prefix engine/bindings/typescript install --ignore-scripts
 npm --prefix engine/bindings/typescript run build
 cd vectora-bot

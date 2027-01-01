@@ -44,7 +44,7 @@ de conversas antes de compartilhar um trecho.
 
 ## Relatar um problema
 
-Procure primeiro nas [issues existentes](https://github.com/vectora-company/vectora/issues). Para
+Procure primeiro nas [issues existentes](https://github.com/vectora-workspace-ai/vectora/issues). Para
 uma vulnerabilidade, siga a
-[política de segurança](https://github.com/vectora-company/vectora/blob/master/SECURITY.md) em vez
+[política de segurança](https://github.com/vectora-workspace-ai/vectora/blob/master/SECURITY.md) em vez
 de publicar detalhes em uma issue.

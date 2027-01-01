@@ -19,7 +19,7 @@ ferramentas, workbenches e conhecimento do workspace.
 **Tags:** `assistente de IA` · `ferramentas de desenvolvimento` · `self-hosted` · `Python` ·
 `TypeScript`
 
-[Repositório no GitHub](https://github.com/vectora-company/vectora) · [Ler a documentação](vectora/)
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/vectora) · [Ler a documentação](vectora/)
 
 ## Vectora Bot
 
@@ -29,7 +29,7 @@ Um agente de IA auto-hospedado para GitHub, WhatsApp, Slack, Discord e Telegram,
 
 **Tags:** `agente de IA` · `GitHub` · `WhatsApp` · `Slack` · `Discord` · `Telegram` · `self-hosted` · `TypeScript`
 
-[Repositório no GitHub](https://github.com/vectora-company/vectora-bot) · [Ler a documentação](vectora-bot/)
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/vectora-bot) · [Ler a documentação](vectora-bot/)
 
 ## Engine
 
@@ -40,7 +40,7 @@ para compartilhar capacidades centrais entre produtos.
 
 **Tags:** `agent runtime` · `framework` · `Rust` · `Python` · `TypeScript`
 
-[Repositório no GitHub](https://github.com/vectora-company/engine) · [Ler a documentação](engine/)
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/engine) · [Ler a documentação](engine/)
 
 ## Vext
 
@@ -51,7 +51,7 @@ oficiais. O projeto está em alfa.
 
 **Tags:** `extensões` · `SDK` · `JSON-RPC` · `TypeScript` · `Python`
 
-[Repositório no GitHub](https://github.com/vectora-company/vext) · [Ler a documentação](vext/)
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/vext) · [Ler a documentação](vext/)
 
 ## Vext Action
 
@@ -62,7 +62,7 @@ quando a interface pública do projeto estiver definida.
 
 **Tags:** `GitHub Actions` · `Vext` · `automação`
 
-[Repositório no GitHub](https://github.com/vectora-company/vext-action) ·
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/vext-action) ·
 [Ler a documentação](vext-action/)
 
 ## Review Action
@@ -74,5 +74,5 @@ hospedada ou auto-hospedada.
 
 **Tags:** `GitHub Action` · `pull requests` · `revisão de código` · `hospedado` · `self-hosted`
 
-[Repositório no GitHub](https://github.com/vectora-company/review-action) ·
+[Repositório no GitHub](https://github.com/vectora-workspace-ai/review-action) ·
 [Ler a documentação](review-action/)

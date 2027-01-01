@@ -12,10 +12,10 @@ project search, and automation tools together while keeping the user in control 
 permissions, and connected providers.
 
 The Vectora application is **open source under AGPL-3.0**. See the
-[license](https://github.com/vectora-company/vectora/blob/master/LICENSE),
-[repository](https://github.com/vectora-company/vectora),
-[contribution guide](https://github.com/vectora-company/vectora/blob/master/CONTRIBUTING.md), and
-[public issues](https://github.com/vectora-company/vectora/issues). Individual local use is free; a
+[license](https://github.com/vectora-workspace-ai/vectora/blob/master/LICENSE),
+[repository](https://github.com/vectora-workspace-ai/vectora),
+[contribution guide](https://github.com/vectora-workspace-ai/vectora/blob/master/CONTRIBUTING.md), and
+[public issues](https://github.com/vectora-workspace-ai/vectora/issues). Individual local use is free; a
 Pro entitlement enables paid features and services. Third-party providers may charge for their own
 usage. The entitlement does not change the code license.
 
@@ -47,7 +47,7 @@ connects external storage services that you operate. See [RAG and Context Graph]
 
 This site contains public installation, configuration, usage, security, and reference guides. It
 follows the stable `0.1.x` line; see the
-[repository changelog](https://github.com/vectora-company/vectora/blob/master/CHANGELOG.md) for the
+[repository changelog](https://github.com/vectora-workspace-ai/vectora/blob/master/CHANGELOG.md) for the
 complete version history. Features may depend on configuration, operating system, provider, or
 external service. A skipped automated test does not establish operational availability.
 

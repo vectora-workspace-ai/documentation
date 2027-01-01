@@ -8,4 +8,4 @@ cascade:
 ---
 
 Source code and contributions:
-[Vext Action on GitHub](https://github.com/vectora-company/vext-action).
+[Vext Action on GitHub](https://github.com/vectora-workspace-ai/vext-action).

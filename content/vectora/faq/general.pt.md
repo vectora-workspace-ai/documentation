@@ -4,7 +4,7 @@ weight: 1
 ---
 
 **Vectora é open source?** Sim. O código-fonte está sob a licença GNU AGPL-3.0. Consulte o arquivo
-[LICENSE](https://github.com/vectora-company/vectora/blob/master/LICENSE) para os termos completos.
+[LICENSE](https://github.com/vectora-workspace-ai/vectora/blob/master/LICENSE) para os termos completos.
 
 **Preciso de conta para usar a Vectora localmente?** Uma instância local pode ser configurada pelo
 operador sem usar os serviços opcionais da Vectora. Recursos que dependem de providers externos,

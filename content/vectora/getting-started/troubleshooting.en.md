@@ -41,7 +41,7 @@ content before sharing a log excerpt.
 
 ## Report a problem
 
-First search [existing issues](https://github.com/vectora-company/vectora/issues). For a
+First search [existing issues](https://github.com/vectora-workspace-ai/vectora/issues). For a
 vulnerability, follow the
-[security policy](https://github.com/vectora-company/vectora/blob/master/SECURITY.md) instead of
+[security policy](https://github.com/vectora-workspace-ai/vectora/blob/master/SECURITY.md) instead of
 publishing details in an issue.
