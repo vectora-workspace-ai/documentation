@@ -38,5 +38,5 @@ obligations.
 ## Report a vulnerability
 
 Use the channel in the
-[security policy](https://github.com/vectora-company/vectora/blob/master/SECURITY.md); do not
+[security policy](https://github.com/vectora-workspace-ai/vectora/blob/master/SECURITY.md); do not
 publish exploitable details in a public issue.

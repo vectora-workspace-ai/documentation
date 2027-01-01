@@ -1,4 +1,4 @@
-module github.com/vectora-company/documentation
+module github.com/vectora-workspace-ai/documentation
 
 go 1.26.1
 

@@ -29,7 +29,7 @@ panel.
 - **In-channel approvals:** external effects show the call and arguments before execution.
 
 Source code and contributions:
-[Vectora Bot on GitHub](https://github.com/vectora-company/vectora-bot).
+[Vectora Bot on GitHub](https://github.com/vectora-workspace-ai/vectora-bot).
 
 > The logo and banner on this page are Vectora Bot's provisional visual identity.
 

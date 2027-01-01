@@ -18,7 +18,7 @@ tools, workbenches, and workspace knowledge.
 
 **Tags:** `AI assistant` · `developer tools` · `self-hosted` · `Python` · `TypeScript`
 
-[GitHub repository](https://github.com/vectora-company/vectora) · [Read the documentation](vectora/)
+[GitHub repository](https://github.com/vectora-workspace-ai/vectora) · [Read the documentation](vectora/)
 
 ## Vectora Bot
 
@@ -28,7 +28,7 @@ A self-hosted AI agent for GitHub, WhatsApp, Slack, Discord and Telegram, runnin
 
 **Tags:** `AI agent` · `GitHub` · `WhatsApp` · `Slack` · `Discord` · `Telegram` · `self-hosted` · `TypeScript`
 
-[GitHub repository](https://github.com/vectora-company/vectora-bot) · [Read the documentation](vectora-bot/)
+[GitHub repository](https://github.com/vectora-workspace-ai/vectora-bot) · [Read the documentation](vectora-bot/)
 
 ## Engine
 
@@ -39,7 +39,7 @@ core agent capabilities across products.
 
 **Tags:** `agent runtime` · `framework` · `Rust` · `Python` · `TypeScript`
 
-[GitHub repository](https://github.com/vectora-company/engine) · [Read the documentation](engine/)
+[GitHub repository](https://github.com/vectora-workspace-ai/engine) · [Read the documentation](engine/)
 
 ## Vext
 
@@ -50,7 +50,7 @@ official extensions. The project is in alpha.
 
 **Tags:** `extensions` · `SDK` · `JSON-RPC` · `TypeScript` · `Python`
 
-[GitHub repository](https://github.com/vectora-company/vext) · [Read the documentation](vext/)
+[GitHub repository](https://github.com/vectora-workspace-ai/vext) · [Read the documentation](vext/)
 
 ## Vext Action
 
@@ -61,7 +61,7 @@ will be added as its public interface is established.
 
 **Tags:** `GitHub Actions` · `Vext` · `automation`
 
-[GitHub repository](https://github.com/vectora-company/vext-action) ·
+[GitHub repository](https://github.com/vectora-workspace-ai/vext-action) ·
 [Read the documentation](vext-action/)
 
 ## Review Action
@@ -73,5 +73,5 @@ self-hosted execution paths.
 
 **Tags:** `GitHub Action` · `pull requests` · `code review` · `hosted` · `self-hosted`
 
-[GitHub repository](https://github.com/vectora-company/review-action) ·
+[GitHub repository](https://github.com/vectora-workspace-ai/review-action) ·
 [Read the documentation](review-action/)

@@ -7,4 +7,4 @@ cascade:
   type: docs
 ---
 
-Código-fonte e contribuições: [Vext no GitHub](https://github.com/vectora-company/vext).
+Código-fonte e contribuições: [Vext no GitHub](https://github.com/vectora-workspace-ai/vext).
